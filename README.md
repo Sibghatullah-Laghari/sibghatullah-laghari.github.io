@@ -10,7 +10,7 @@ This repository contains the source code for my personal portfolio website.
 
 ## Development:
 
-> If you’re cloning this repo to run it locally, the exact scripts may vary based on what’s in `package.json`.
+> If you’re cloning this repo to run it locally, the exact scripts may vary based on what’s in `package.json`..
 
 1. Install dependencies:
 
