@@ -2,7 +2,7 @@
 
 This repository contains the source code for my personal portfolio website.
 
-## Tech stack:
+## Tech stack:-
 
 - **Astro** (site framework)
 - **JavaScript** (client-side enhancements)
